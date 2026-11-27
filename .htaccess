@@ -1,0 +1,11 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# Private folders carry their own 'Require all denied' file (config, storage, database,
+# services, includes, python_ai, cron, vendor). Block stray data files everywhere.
+<FilesMatch "\.(sql|md|json|lock|joblib|csv|log|ini|py|bat|sh)$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "\.example\.php$">
+    Require all denied
+</FilesMatch>

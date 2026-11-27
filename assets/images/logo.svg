@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 64" fill="none">
+  <defs>
+    <linearGradient id="ggL" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3.5 56.7 17.75v28.5L32 60.5 7.3 46.25v-28.5Z" fill="#0B1F33"/>
+  <path d="M32 3.5 56.7 17.75v28.5L32 60.5 7.3 46.25v-28.5Z" stroke="url(#ggL)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M22 14c0 12 20 12 20 24s-20 12-20 12" stroke="#2DD4BF" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M42 14c0 12-20 12-20 24s20 12 20 12" stroke="#60A5FA" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M25 19.5h14M25.5 32.5h13M25 44.5h14" stroke="#F1F5F9" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="42" cy="38" r="3.4" fill="#F59E0B"/>
+  <text x="70" y="42" font-family="Bricolage Grotesque, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#0B1F33" letter-spacing="-0.5">Gluco<tspan fill="#0D9488">Gen</tspan></text>
+</svg>
