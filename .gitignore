@@ -3,7 +3,8 @@ config/local.php
 .env
 
 # Composer dependencies (run: composer install)
-vendor/
+/vendor/*
+!/vendor/.htaccess
 
 # Runtime data
 storage/logs/*
